@@ -70,3 +70,4 @@ develop_specs/
 *.egg-info/
 
 testing/webots_rtdl
+.omc/
